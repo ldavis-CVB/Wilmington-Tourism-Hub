@@ -77,7 +77,8 @@
       "source": "team",
       "category": "Staff",
       "link_label": "Full staff directory",
-      "link_url": "/contact/"
+      "link_url": "/contact/",
+      "limit": 1
     },
     {
       "type": "downloads",
