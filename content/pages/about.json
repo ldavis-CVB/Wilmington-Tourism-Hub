@@ -1,0 +1,114 @@
+{
+  "title": "About Us",
+  "eyebrow": "Who we are",
+  "intro": "We are the official destination marketing organization for our area. Our job is to bring visitors here, and their spending supports local businesses, jobs and public services.",
+  "blocks": [
+    {
+      "type": "cards",
+      "heading": "Mission and vision",
+      "cards": [
+        {
+          "title": "Our mission",
+          "body": "Replace with your mission statement."
+        },
+        {
+          "title": "Our vision",
+          "body": "Replace with your vision statement."
+        },
+        {
+          "title": "What a destination organization does",
+          "body": "We market the destination to leisure travelers, meeting planners and sports organizers, support local tourism businesses, and measure what visitors mean to the local economy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "How we're funded",
+      "body": "Our work is funded mainly by the **room occupancy (lodging) tax** that visitors pay when they stay overnight. Residents don't pay it.\n\nExplain here how the tax is collected, how it's divided, and where the money goes. For example: destination marketing, tourism-related capital projects, and the local general fund."
+    },
+    {
+      "type": "chart",
+      "heading": "Room occupancy tax collections by year",
+      "prefix": "$",
+      "sample": true,
+      "caption": "Annual collections, fiscal years.",
+      "points": [
+        {
+          "label": "FY20",
+          "value": 9800000
+        },
+        {
+          "label": "FY21",
+          "value": 11200000
+        },
+        {
+          "label": "FY22",
+          "value": 14600000
+        },
+        {
+          "label": "FY23",
+          "value": 15900000
+        },
+        {
+          "label": "FY24",
+          "value": 16400000
+        },
+        {
+          "label": "FY25",
+          "value": 17100000
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "Leadership",
+      "source": "team",
+      "category": "Leadership"
+    },
+    {
+      "type": "list",
+      "heading": "Board of directors",
+      "source": "team",
+      "category": "Board"
+    },
+    {
+      "type": "list",
+      "heading": "Staff",
+      "source": "team",
+      "category": "Staff",
+      "link_label": "Full staff directory",
+      "link_url": "/contact/"
+    },
+    {
+      "type": "downloads",
+      "heading": "Annual report and strategic plan",
+      "files": [
+        {
+          "title": "Annual report",
+          "description": "Add the PDF in the site editor.",
+          "sample": true,
+          "format": "PDF"
+        },
+        {
+          "title": "Strategic plan",
+          "description": "Add the PDF in the site editor.",
+          "sample": true,
+          "format": "PDF"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Governance and transparency",
+      "background": "sand",
+      "body": "Board meetings are open to the public. Agendas, minutes and budgets are posted below.\n\n- **Meeting schedule:** add your schedule here\n- **Agendas and minutes:** link to your archive\n- **Budgets:** link to the current and prior year budgets"
+    },
+    {
+      "type": "cta",
+      "heading": "Tourism Master Plan",
+      "body": "Our long-range plan for growing the visitor economy in a way that works for residents.",
+      "button_label": "Visit DestinationRise.com",
+      "button_url": "https://destinationrise.com"
+    }
+  ]
+}

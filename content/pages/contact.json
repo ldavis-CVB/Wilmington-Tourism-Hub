@@ -1,0 +1,20 @@
+{
+  "title": "Contact",
+  "eyebrow": "Get in touch",
+  "intro": "Questions about tourism data, partnering or anything else? Reach the right person below.",
+  "blocks": [
+    {
+      "type": "form",
+      "heading": "Send us a message",
+      "body": "We usually reply within two business days.",
+      "form_url": "",
+      "button_label": "Contact us"
+    },
+    {
+      "type": "list",
+      "heading": "Staff directory",
+      "source": "team",
+      "category": "Staff"
+    }
+  ]
+}

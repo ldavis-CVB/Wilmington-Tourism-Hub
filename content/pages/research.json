@@ -1,0 +1,65 @@
+{
+  "title": "Research & Resources",
+  "eyebrow": "Data and toolkits",
+  "intro": "Studies, reports, toolkits and presentation-ready materials about our visitor economy.",
+  "blocks": [
+    {
+      "type": "list",
+      "heading": "Research library",
+      "source": "research",
+      "show_filters": true,
+      "intro": "Visitor profiles, economic impact studies, sentiment surveys and industry reports."
+    },
+    {
+      "type": "form",
+      "heading": "Data request",
+      "background": "sand",
+      "body": "Need a number you can't find here? Tell us what you need and how you'll use it.",
+      "form_url": "",
+      "button_label": "Request data"
+    },
+    {
+      "type": "cards",
+      "heading": "Toolkits",
+      "cards": [
+        {
+          "title": "Brand assets",
+          "body": "Logos, colors and usage guidelines.",
+          "link_label": "Add link",
+          "link_url": ""
+        },
+        {
+          "title": "Photo and video library",
+          "body": "Approved images and footage for partners and media.",
+          "link_label": "Add link",
+          "link_url": ""
+        },
+        {
+          "title": "Social media guides",
+          "body": "Hashtags, handles and tips for promoting the destination.",
+          "link_label": "Add link",
+          "link_url": ""
+        }
+      ]
+    },
+    {
+      "type": "downloads",
+      "heading": "Presentation-ready slides and fact sheets",
+      "background": "sand",
+      "files": [
+        {
+          "title": "Tourism fact sheet",
+          "description": "One page of the key numbers.",
+          "sample": true,
+          "format": "PDF"
+        },
+        {
+          "title": "Stakeholder presentation",
+          "description": "Slides for presentations to civic groups and officials.",
+          "sample": true,
+          "format": "PPTX"
+        }
+      ]
+    }
+  ]
+}

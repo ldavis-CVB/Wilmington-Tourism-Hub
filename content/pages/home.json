@@ -1,0 +1,89 @@
+{
+  "title": "Home",
+  "description": "How tourism supports our community: visitor spending, jobs, tax relief, research, and ways to get involved.",
+  "blocks": [
+    {
+      "type": "hero_stat",
+      "eyebrow": "Tourism by the numbers",
+      "value": "$X.XB",
+      "sample": true,
+      "label": "Visitors spent $X.X billion in our community last year, supporting local jobs, businesses and services.",
+      "source": "SAMPLE. Add your economic impact source in the site editor.",
+      "button_label": "See the numbers",
+      "button_url": "/tourism-by-the-numbers/",
+      "second_button_label": "Why tourism matters",
+      "second_button_url": "/why-tourism-matters/"
+    },
+    {
+      "type": "audiences",
+      "heading": "I am a…",
+      "items": [
+        {
+          "label": "Partner",
+          "description": "Promote your business, submit events and deals, and find grants and training.",
+          "url": "/partners/"
+        },
+        {
+          "label": "Resident",
+          "description": "See how visitors help pay for the things you love here, and how to get involved.",
+          "url": "/community/"
+        },
+        {
+          "label": "Stakeholder or elected official",
+          "description": "Economic impact, lodging performance, research and ready-to-use fact sheets.",
+          "url": "/tourism-by-the-numbers/"
+        },
+        {
+          "label": "Job seeker",
+          "description": "Open positions, career paths and training across hospitality.",
+          "url": "/careers/"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "heading": "Latest snapshot",
+      "background": "sand",
+      "intro": "Headline numbers from our most recent reporting period. [See the full dashboard](/tourism-by-the-numbers/).",
+      "source": "SAMPLE figures. Replace in the site editor.",
+      "stats": [
+        {
+          "label": "Visitor spending",
+          "value": "$X.XB",
+          "sample": true,
+          "delta": "+X.X% vs last year",
+          "delta_tone": "positive"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "X,XXX",
+          "sample": true,
+          "delta": "+X.X% vs last year",
+          "delta_tone": "positive"
+        },
+        {
+          "label": "Hotel occupancy",
+          "value": "XX.X%",
+          "sample": true,
+          "delta": "−X.X pts vs last year",
+          "delta_tone": "negative"
+        },
+        {
+          "label": "Tax relief per household",
+          "value": "$XXX",
+          "sample": true,
+          "note": "State and local taxes visitors pay, per household"
+        }
+      ]
+    },
+    {
+      "type": "featured",
+      "heading": "Featured story"
+    },
+    {
+      "type": "newsletter",
+      "heading": "Get the industry newsletter",
+      "body": "Monthly numbers, research, partner opportunities and industry events, straight to your inbox."
+    }
+  ]
+}

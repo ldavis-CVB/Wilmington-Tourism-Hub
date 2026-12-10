@@ -1,0 +1,77 @@
+{
+  "title": "Partner Hub",
+  "eyebrow": "For tourism businesses",
+  "intro": "Resources for hotels, restaurants, attractions, retailers and every business that serves visitors.",
+  "blocks": [
+    {
+      "type": "cards",
+      "heading": "Benefits of partnering",
+      "cards": [
+        {
+          "title": "Reach more visitors",
+          "body": "Get in front of travelers planning trips here."
+        },
+        {
+          "title": "Grow your skills",
+          "body": "Webinars, workshops and front-line ambassador training."
+        },
+        {
+          "title": "Get connected",
+          "body": "Industry events, research and a network of local tourism businesses."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "How to join",
+      "background": "sand",
+      "body": "Explain who can become a partner and the steps to join."
+    },
+    {
+      "type": "cards",
+      "heading": "Ways to promote your business",
+      "cards": [
+        {
+          "title": "Free listing",
+          "body": "Add your business to the visitor website."
+        },
+        {
+          "title": "Co-op advertising",
+          "body": "Join cooperative campaigns at a shared cost."
+        },
+        {
+          "title": "Other paid opportunities",
+          "body": "Describe sponsorships and other paid options."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "heading": "Submit an event or a deal",
+      "background": "sand",
+      "body": "Share upcoming events and visitor offers so we can include them on the visitor website.",
+      "form_url": "",
+      "button_label": "Submit an event or deal"
+    },
+    {
+      "type": "list",
+      "heading": "Partner education",
+      "source": "events",
+      "category": "Partner education",
+      "intro": "Upcoming webinars, workshops and ambassador training."
+    },
+    {
+      "type": "text",
+      "heading": "Grants and funding",
+      "background": "sand",
+      "body": "Describe available event or tourism development grants, eligibility and deadlines."
+    },
+    {
+      "type": "cta",
+      "heading": "Partner portal",
+      "body": "Already a partner? Sign in to update your listing.",
+      "button_label": "Go to the partner portal",
+      "button_url": ""
+    }
+  ]
+}

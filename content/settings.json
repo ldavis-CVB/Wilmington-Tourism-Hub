@@ -1,0 +1,82 @@
+{
+  "site_name": "Tourism Works Here",
+  "org_name": "Wilmington and Beaches CVB",
+  "site_url": "",
+  "footer_about": "The industry and community hub for the value of tourism: the numbers, the research, the jobs, and the people who make our visitor economy work.",
+  "visitor_site_label": "Plan a visit",
+  "visitor_site_url": "https://www.wilmingtonandbeaches.com",
+  "newsletter_url": "",
+  "email": "",
+  "phone": "",
+  "address": "",
+  "nav": [
+    {
+      "label": "About",
+      "url": "/about/"
+    },
+    {
+      "label": "By the Numbers",
+      "url": "/tourism-by-the-numbers/"
+    },
+    {
+      "label": "Why Tourism Matters",
+      "url": "/why-tourism-matters/"
+    },
+    {
+      "label": "Research",
+      "url": "/research/"
+    },
+    {
+      "label": "Careers",
+      "url": "/careers/"
+    },
+    {
+      "label": "Partners",
+      "url": "/partners/"
+    },
+    {
+      "label": "Community",
+      "url": "/community/"
+    },
+    {
+      "label": "News",
+      "url": "/news/"
+    }
+  ],
+  "footer_links": [
+    {
+      "label": "Contact & staff directory",
+      "url": "/contact/"
+    },
+    {
+      "label": "Media room",
+      "url": "/news/#media-room"
+    },
+    {
+      "label": "Board meetings & minutes",
+      "url": "/about/#governance-and-transparency"
+    },
+    {
+      "label": "Accessibility",
+      "url": "/accessibility/"
+    },
+    {
+      "label": "Search",
+      "url": "/search/"
+    }
+  ],
+  "social": [
+    {
+      "label": "LinkedIn",
+      "url": ""
+    },
+    {
+      "label": "Facebook",
+      "url": ""
+    },
+    {
+      "label": "Instagram",
+      "url": ""
+    }
+  ]
+}

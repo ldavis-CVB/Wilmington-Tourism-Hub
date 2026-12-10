@@ -1,0 +1,75 @@
+{
+  "title": "Why Tourism Matters",
+  "eyebrow": "Tourism 101",
+  "intro": "Tourism is more than vacations. Visitor spending flows through the whole local economy and helps pay for the things residents enjoy every day.",
+  "blocks": [
+    {
+      "type": "cards",
+      "heading": "Visitor economy 101",
+      "intro": "How a visitor's dollar moves through the community.",
+      "cards": [
+        {
+          "title": "1. Visitors spend",
+          "body": "On lodging, dining, shopping, attractions and transportation."
+        },
+        {
+          "title": "2. Businesses earn and hire",
+          "body": "That spending supports local businesses and the people they employ."
+        },
+        {
+          "title": "3. Dollars recirculate",
+          "body": "Employees and businesses spend their earnings locally, multiplying the impact."
+        },
+        {
+          "title": "4. Taxes support services",
+          "body": "Sales and occupancy taxes paid by visitors help fund local services and ease the tax burden on residents."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Tourism and quality of life",
+      "background": "sand",
+      "body": "Many of the restaurants, events, attractions and amenities residents love can stay open because visitors help support them. Describe local examples here."
+    },
+    {
+      "type": "text",
+      "heading": "Tourism and economic development",
+      "body": "Today's visitor is often tomorrow's resident, business owner or investor. Share examples of visits that led to relocations or new investment."
+    },
+    {
+      "type": "text",
+      "heading": "Sustainability and responsible tourism",
+      "background": "sand",
+      "body": "Explain how you're working to protect natural resources, manage growth and keep tourism working for residents."
+    },
+    {
+      "type": "video",
+      "heading": "Explainer videos",
+      "url": "",
+      "caption": "Paste a YouTube or Vimeo link in the site editor."
+    },
+    {
+      "type": "faq",
+      "heading": "FAQs and myth-busting",
+      "items": [
+        {
+          "question": "Do residents pay the occupancy tax?",
+          "answer": "No. It's paid by visitors staying overnight in hotels and short-term rentals. Add local details here."
+        },
+        {
+          "question": "Why spend money marketing a place people already visit?",
+          "answer": "Destinations compete for every trip. Marketing keeps visitors coming in slower seasons and attracts meetings and events. Add your return-on-investment figure here."
+        },
+        {
+          "question": "Doesn't tourism just mean more traffic?",
+          "answer": "Address local concerns honestly here, along with what's being done about them."
+        },
+        {
+          "question": "Are tourism jobs good jobs?",
+          "answer": "Hospitality offers entry points and career ladders into management, sales, culinary arts and more. [See career paths](/careers/)."
+        }
+      ]
+    }
+  ]
+}

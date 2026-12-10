@@ -1,0 +1,272 @@
+{
+  "title": "Tourism by the Numbers",
+  "eyebrow": "KPI dashboard",
+  "intro": "The latest figures on visitors, spending, jobs and lodging performance. **Every number below is a placeholder marked Sample** until it's replaced with real data in the site editor.",
+  "blocks": [
+    {
+      "type": "stats",
+      "heading": "Visitor volume and spending",
+      "source": "SAMPLE. Add the study or data provider.",
+      "stats": [
+        {
+          "label": "Annual visitors",
+          "value": "X.XM",
+          "sample": true,
+          "delta": "+X.X% vs last year",
+          "delta_tone": "positive"
+        },
+        {
+          "label": "Visitor spending",
+          "value": "$X.XB",
+          "sample": true,
+          "delta": "+X.X% vs last year",
+          "delta_tone": "positive"
+        },
+        {
+          "label": "Overnight share",
+          "value": "XX%",
+          "sample": true
+        },
+        {
+          "label": "Average spend per trip",
+          "value": "$XXX",
+          "sample": true
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "heading": "Economic impact",
+      "background": "sand",
+      "source": "SAMPLE. Add the study or data provider.",
+      "stats": [
+        {
+          "label": "Jobs supported",
+          "value": "X,XXX",
+          "sample": true,
+          "delta": "+X.X% vs last year",
+          "delta_tone": "positive"
+        },
+        {
+          "label": "Wages paid",
+          "value": "$XXXM",
+          "sample": true
+        },
+        {
+          "label": "State tax revenue",
+          "value": "$XXM",
+          "sample": true
+        },
+        {
+          "label": "Local tax revenue",
+          "value": "$XXM",
+          "sample": true
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "heading": "Tax relief per household",
+      "stats": [
+        {
+          "label": "Tax relief per household",
+          "value": "$XXX",
+          "sample": true,
+          "note": "Without visitor-generated taxes, each household would pay this much more a year to keep current services."
+        }
+      ],
+      "source": "SAMPLE. Typically state and local taxes from visitor spending divided by the number of households."
+    },
+    {
+      "type": "stats",
+      "heading": "Lodging performance",
+      "background": "sand",
+      "source": "SAMPLE. Add your lodging data provider.",
+      "stats": [
+        {
+          "label": "Occupancy",
+          "value": "XX.X%",
+          "sample": true,
+          "delta": "−X.X pts vs last year",
+          "delta_tone": "negative"
+        },
+        {
+          "label": "Average daily rate (ADR)",
+          "value": "$XXX",
+          "sample": true,
+          "delta": "+X.X% vs last year",
+          "delta_tone": "positive"
+        },
+        {
+          "label": "Revenue per available room (RevPAR)",
+          "value": "$XXX",
+          "sample": true,
+          "delta": "+X.X% vs last year",
+          "delta_tone": "positive"
+        },
+        {
+          "label": "Occupancy tax collected",
+          "value": "$XX.XM",
+          "sample": true,
+          "delta": "+X.X% vs last year",
+          "delta_tone": "positive"
+        }
+      ]
+    },
+    {
+      "type": "chart",
+      "heading": "Hotel occupancy by month",
+      "suffix": "%",
+      "sample": true,
+      "caption": "Monthly occupancy, most recent 12 months.",
+      "points": [
+        {
+          "label": "Jan",
+          "value": 48
+        },
+        {
+          "label": "Feb",
+          "value": 55
+        },
+        {
+          "label": "Mar",
+          "value": 63
+        },
+        {
+          "label": "Apr",
+          "value": 68
+        },
+        {
+          "label": "May",
+          "value": 74
+        },
+        {
+          "label": "Jun",
+          "value": 84
+        },
+        {
+          "label": "Jul",
+          "value": 88
+        },
+        {
+          "label": "Aug",
+          "value": 82
+        },
+        {
+          "label": "Sep",
+          "value": 70
+        },
+        {
+          "label": "Oct",
+          "value": 66
+        },
+        {
+          "label": "Nov",
+          "value": 56
+        },
+        {
+          "label": "Dec",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "heading": "Meetings and sports",
+      "source": "SAMPLE.",
+      "stats": [
+        {
+          "label": "Groups booked",
+          "value": "XXX",
+          "sample": true
+        },
+        {
+          "label": "Room nights booked",
+          "value": "XX,XXX",
+          "sample": true,
+          "delta": "+X.X% vs last year",
+          "delta_tone": "positive"
+        },
+        {
+          "label": "Sports events hosted",
+          "value": "XX",
+          "sample": true
+        },
+        {
+          "label": "Estimated event impact",
+          "value": "$XX.XM",
+          "sample": true
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "heading": "Marketing results",
+      "background": "sand",
+      "source": "SAMPLE.",
+      "stats": [
+        {
+          "label": "Website visits",
+          "value": "X.XM",
+          "sample": true,
+          "delta": "+X.X% vs last year",
+          "delta_tone": "positive"
+        },
+        {
+          "label": "Campaign reach",
+          "value": "XXM",
+          "sample": true
+        },
+        {
+          "label": "Return on marketing investment",
+          "value": "$XX : $1",
+          "sample": true,
+          "note": "Visitor spending generated per marketing dollar"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "heading": "Airport and travel",
+      "source": "SAMPLE. Add your airport's reporting.",
+      "stats": [
+        {
+          "label": "Airport passengers",
+          "value": "X.XM",
+          "sample": true,
+          "delta": "+X.X% vs last year",
+          "delta_tone": "positive"
+        },
+        {
+          "label": "Nonstop destinations",
+          "value": "XX",
+          "sample": true
+        },
+        {
+          "label": "Seat capacity",
+          "value": "X.XM",
+          "sample": true
+        }
+      ]
+    },
+    {
+      "type": "downloads",
+      "heading": "Download the snapshots",
+      "intro": "Monthly and quarterly snapshots, ready to share or print.",
+      "files": [
+        {
+          "title": "Monthly snapshot",
+          "description": "Add the latest PDF in the site editor.",
+          "sample": true,
+          "format": "PDF"
+        },
+        {
+          "title": "Quarterly snapshot",
+          "description": "Add the latest PDF in the site editor.",
+          "sample": true,
+          "format": "PDF"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Community Connection",
+  "eyebrow": "For residents",
+  "intro": "Tourism works best when it works for the people who live here. See what residents told us, and find ways to get involved.",
+  "blocks": [
+    {
+      "type": "stats",
+      "heading": "What we heard",
+      "intro": "Highlights from our latest resident sentiment survey.",
+      "source": "SAMPLE. Add your survey details.",
+      "stats": [
+        {
+          "label": "Residents who say tourism benefits the area",
+          "value": "XX%",
+          "sample": true
+        },
+        {
+          "label": "Who say it improves quality of life",
+          "value": "XX%",
+          "sample": true
+        },
+        {
+          "label": "Survey responses",
+          "value": "X,XXX",
+          "sample": true
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ways to get involved",
+      "background": "sand",
+      "cards": [
+        {
+          "title": "Volunteer ambassadors",
+          "body": "Welcome visitors at events and visitor centers."
+        },
+        {
+          "title": "Advisory groups",
+          "body": "Help shape tourism planning for our area."
+        },
+        {
+          "title": "Be a tourist in your own town",
+          "body": "Resident perks and programs to explore close to home."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "Community stories",
+      "source": "news",
+      "category": "Community story",
+      "limit": 6
+    },
+    {
+      "type": "form",
+      "heading": "Speakers bureau",
+      "background": "sand",
+      "body": "Request a presentation on the value of tourism for your civic group, school or business association.",
+      "form_url": "",
+      "button_label": "Request a speaker"
+    }
+  ]
+}

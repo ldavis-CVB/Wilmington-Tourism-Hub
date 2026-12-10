@@ -1,0 +1,402 @@
+# Site editor (Decap CMS) for the tourism hub.
+# Saving in /admin commits a file under content/ to GitHub; Vercel then
+# rebuilds the site and the change is live in about a minute.
+
+backend:
+  name: github
+  repo: YOUR-GITHUB-ACCOUNT/tourism-hub   # set this once the GitHub repo exists
+  branch: main
+  auth_endpoint: api/auth
+  commit_messages:
+    create: "Add {{collection}} “{{slug}}” (site editor)"
+    update: "Update {{collection}} “{{slug}}” (site editor)"
+    delete: "Delete {{collection}} “{{slug}}” (site editor)"
+    uploadMedia: "Upload “{{path}}” (site editor)"
+    deleteMedia: "Delete “{{path}}” (site editor)"
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+# The live site is the preview: changes appear there about a minute after publishing.
+editor:
+  preview: false
+
+collections:
+
+  # ------------------------------------------------------------------ pages
+  - name: pages
+    label: Pages
+    label_singular: Page
+    description: >-
+      Each page is a stack of blocks. Add, reorder or remove blocks to change
+      the page. Anything marked Sample shows a yellow SAMPLE tag on the site
+      until you untick it. The file name is the page address: "about" is
+      /about/ and "home" is the home page, so don't rename or delete "home".
+    folder: content/pages
+    format: json
+    extension: json
+    create: true
+    slug: "{{title}}"
+    identifier_field: title
+    summary: "{{title}}"
+    fields:
+      - { name: title, label: Page title, widget: string }
+      - { name: eyebrow, label: Small label above the title, widget: string, required: false }
+      - { name: intro, label: Intro, widget: markdown, required: false, buttons: [bold, italic, link, bulleted-list], editor_components: [] }
+      - { name: description, label: Search result description, widget: text, required: false, hint: "About 150 characters. Leave blank to use the intro." }
+      - name: blocks
+        label: Blocks
+        label_singular: block
+        widget: list
+        required: false
+        types:
+          - label: Text
+            name: text
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - &heading { name: heading, label: Heading, widget: string, required: false }
+              - &background { name: background, label: Background, widget: select, required: false, default: "", options: [{ label: White, value: "" }, { label: Sand, value: sand }, { label: Navy, value: navy }] }
+              - { name: body, label: Text, widget: markdown }
+
+          - label: Big headline number
+            name: hero_stat
+            widget: object
+            summary: "{{fields.value}}"
+            fields:
+              - { name: eyebrow, label: Small label, widget: string, required: false }
+              - { name: value, label: The number, widget: string, hint: "For example $1.2B" }
+              - { name: label, label: What it means, widget: text }
+              - { name: source, label: Source, widget: string, required: false }
+              - { name: body, label: More text, widget: markdown, required: false }
+              - { name: button_label, label: Button text, widget: string, required: false }
+              - { name: button_url, label: Button link, widget: string, required: false, hint: "A page like /about/ or a full web address" }
+              - { name: second_button_label, label: Second button text, widget: string, required: false }
+              - { name: second_button_url, label: Second button link, widget: string, required: false }
+              - &sample { name: sample, label: Sample (not real yet), widget: boolean, default: false, required: false }
+
+          - label: '"I am a…" buttons'
+            name: audiences
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - *heading
+              - name: items
+                label: Buttons
+                label_singular: button
+                widget: list
+                summary: "{{fields.label}}"
+                fields:
+                  - { name: label, label: Audience, widget: string }
+                  - { name: description, label: Short description, widget: string }
+                  - { name: url, label: Link, widget: string }
+
+          - label: Cards
+            name: cards
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - *heading
+              - &intro { name: intro, label: Intro, widget: markdown, required: false, buttons: [bold, italic, link], editor_components: [] }
+              - *background
+              - name: cards
+                label: Cards
+                label_singular: card
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { name: title, label: Title, widget: string }
+                  - { name: body, label: Text, widget: markdown, required: false }
+                  - { name: link_label, label: Link text, widget: string, required: false }
+                  - { name: link_url, label: Link, widget: string, required: false }
+
+          - label: Stat tiles (KPIs)
+            name: stats
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - *heading
+              - *intro
+              - *background
+              - name: stats
+                label: Stats
+                label_singular: stat
+                widget: list
+                summary: "{{fields.label}}: {{fields.value}}"
+                fields:
+                  - { name: label, label: Label, widget: string }
+                  - { name: value, label: Value, widget: string, hint: "As you want it shown, for example $1.2B, 12,400 or 68.5%" }
+                  - { name: delta, label: Change, widget: string, required: false, hint: "For example +4.2% vs last year" }
+                  - { name: delta_tone, label: "Is that change good or bad?", widget: select, required: false, default: positive, options: [{ label: "Good (green, up arrow)", value: positive }, { label: "Bad (red, down arrow)", value: negative }, { label: "Neither (gray)", value: neutral }] }
+                  - { name: note, label: Note, widget: string, required: false }
+                  - *sample
+              - &source { name: source, label: Source, widget: string, required: false }
+
+          - label: Bar chart
+            name: chart
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - *heading
+              - *intro
+              - *background
+              - { name: prefix, label: Before each number, widget: string, required: false, hint: "For example $" }
+              - { name: suffix, label: After each number, widget: string, required: false, hint: "For example %" }
+              - name: points
+                label: Bars
+                label_singular: bar
+                widget: list
+                summary: "{{fields.label}}: {{fields.value}}"
+                fields:
+                  - { name: label, label: Label, widget: string, hint: "For example Jan or FY25" }
+                  - { name: value, label: Value, widget: number, value_type: float }
+              - { name: caption, label: Caption, widget: string, required: false }
+              - *source
+              - *sample
+
+          - label: FAQ
+            name: faq
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - *heading
+              - *intro
+              - *background
+              - name: items
+                label: Questions
+                label_singular: question
+                widget: list
+                summary: "{{fields.question}}"
+                fields:
+                  - { name: question, label: Question, widget: string }
+                  - { name: answer, label: Answer, widget: markdown }
+
+          - label: Call to action
+            name: cta
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - { name: heading, label: Heading, widget: string }
+              - { name: body, label: Text, widget: markdown, required: false }
+              - { name: button_label, label: Button text, widget: string, required: false }
+              - { name: button_url, label: Button link, widget: string, required: false }
+              - { name: second_button_label, label: Second button text, widget: string, required: false }
+              - { name: second_button_url, label: Second button link, widget: string, required: false }
+
+          - label: Form
+            name: form
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - *heading
+              - *background
+              - { name: body, label: Text, widget: markdown, required: false }
+              - { name: form_url, label: Form link, widget: string, required: false, hint: "Paste the share link from Microsoft Forms or Google Forms" }
+              - { name: embed, label: "Show the form on the page (instead of a button)", widget: boolean, default: false, required: false }
+              - { name: button_label, label: Button text, widget: string, required: false }
+
+          - label: Downloads
+            name: downloads
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - *heading
+              - *intro
+              - *background
+              - name: files
+                label: Files
+                label_singular: file
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { name: title, label: Title, widget: string }
+                  - { name: description, label: Description, widget: string, required: false }
+                  - { name: file, label: Upload a file, widget: file, required: false }
+                  - { name: url, label: Or link to a file, widget: string, required: false }
+                  - { name: format, label: Format label, widget: string, required: false, hint: "For example PDF. Leave blank to detect it." }
+                  - *sample
+
+          - label: Video
+            name: video
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - *heading
+              - *intro
+              - *background
+              - { name: url, label: YouTube or Vimeo link, widget: string, required: false }
+              - { name: caption, label: Caption, widget: string, required: false }
+
+          - label: Featured story
+            name: featured
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - *heading
+              - *background
+              - { name: note, label: Note, widget: hidden, default: "Shows the newest news story marked Featured." }
+
+          - label: Newsletter signup
+            name: newsletter
+            widget: object
+            summary: "{{fields.heading}}"
+            fields:
+              - { name: heading, label: Heading, widget: string }
+              - { name: body, label: Text, widget: markdown, required: false }
+              - { name: form_url, label: Signup link, widget: string, required: false, hint: "Leave blank to use the one in Site settings" }
+              - { name: button_label, label: Button text, widget: string, required: false }
+
+          - label: List (news, jobs, research, people or events)
+            name: list
+            widget: object
+            summary: "{{fields.heading}} ({{fields.source}})"
+            fields:
+              - *heading
+              - *intro
+              - *background
+              - { name: source, label: Show, widget: select, options: [{ label: News, value: news }, { label: Jobs, value: jobs }, { label: Research, value: research }, { label: People, value: team }, { label: Events, value: events }] }
+              - { name: category, label: Only this category, widget: string, required: false, hint: "Must match exactly, for example Leadership, Board, Staff, Hiring event or Community story" }
+              - { name: limit, label: How many to show, widget: number, value_type: int, required: false, hint: "Leave blank to show all" }
+              - { name: show_filters, label: Show category filter buttons, widget: boolean, default: false, required: false }
+              - { name: link_label, label: '"See more" link text', widget: string, required: false }
+              - { name: link_url, label: '"See more" link', widget: string, required: false }
+
+  # ------------------------------------------------------------------ news
+  - name: news
+    label: News & stories
+    label_singular: Story
+    description: Press releases, stories and newsletter issues.
+    folder: content/news
+    format: json
+    extension: json
+    create: true
+    slug: "{{year}}-{{month}}-{{slug}}"
+    sortable_fields: [date, title, category]
+    summary: "{{title}} · {{date}}"
+    fields:
+      - { name: title, label: Title, widget: string }
+      - &date { name: date, label: Date, widget: datetime, format: YYYY-MM-DD, date_format: MMMM D, YYYY, time_format: false }
+      - { name: category, label: Category, widget: select, options: [Press release, Story, Community story, Career story, Newsletter] }
+      - { name: featured, label: Feature on the home page, widget: boolean, default: false, required: false }
+      - { name: summary, label: Summary, widget: text, hint: One or two sentences for cards and search results. }
+      - { name: image, label: Image, widget: image, required: false }
+      - { name: image_alt, label: "Image description (for screen readers)", widget: string, required: false }
+      - { name: body, label: Story, widget: markdown }
+      - &sample_item { name: sample, label: Sample (placeholder), widget: boolean, default: false, required: false }
+
+  # ------------------------------------------------------------------ jobs
+  - name: jobs
+    label: Job board
+    label_singular: Job
+    description: Jobs disappear from the site automatically after their closing date.
+    folder: content/jobs
+    format: json
+    extension: json
+    create: true
+    slug: "{{employer}}-{{title}}"
+    sortable_fields: [posted, title, employer]
+    summary: "{{title}} · {{employer}}"
+    fields:
+      - { name: title, label: Job title, widget: string }
+      - { name: employer, label: Employer, widget: string }
+      - { name: location, label: Location, widget: string, required: false }
+      - { name: job_type, label: Type, widget: select, options: [Full-time, Part-time, Seasonal, Internship] }
+      - { name: pay, label: Pay, widget: string, required: false }
+      - { name: posted, label: Date posted, widget: datetime, format: YYYY-MM-DD, date_format: MMMM D, YYYY, time_format: false }
+      - { name: expires, label: Closing date, widget: datetime, format: YYYY-MM-DD, date_format: MMMM D, YYYY, time_format: false, required: false }
+      - { name: description, label: Description, widget: markdown }
+      - { name: apply_url, label: "How to apply (link or email as mailto:)", widget: string, required: false }
+      - *sample_item
+
+  # ------------------------------------------------------------------ research
+  - name: research
+    label: Research library
+    label_singular: Report
+    folder: content/research
+    format: json
+    extension: json
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: [date, title, category]
+    summary: "{{title}} · {{category}}"
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: category, label: Category, widget: select, options: [Economic impact, Visitor profile, Sentiment survey, Industry report, Market report] }
+      - *date
+      - { name: summary, label: Summary, widget: text }
+      - { name: file, label: Upload the report, widget: file, required: false }
+      - { name: url, label: Or link to it, widget: string, required: false }
+      - *sample_item
+
+  # ------------------------------------------------------------------ team
+  - name: team
+    label: People
+    label_singular: Person
+    description: Leadership, board and staff. Group decides where each person appears.
+    folder: content/team
+    format: json
+    extension: json
+    create: true
+    slug: "{{name}}"
+    sortable_fields: [name, group, order]
+    summary: "{{name}} · {{role}} ({{group}})"
+    fields:
+      - { name: name, label: Name, widget: string }
+      - { name: role, label: Title, widget: string }
+      - { name: group, label: Group, widget: select, options: [Leadership, Board, Staff] }
+      - { name: order, label: Order within group, widget: number, value_type: int, default: 10, hint: Lower numbers show first. }
+      - { name: email, label: Email, widget: string, required: false }
+      - { name: photo, label: Photo, widget: image, required: false }
+      - *sample_item
+
+  # ------------------------------------------------------------------ events
+  - name: events
+    label: Events
+    label_singular: Event
+    description: Past events drop off the site automatically.
+    folder: content/events
+    format: json
+    extension: json
+    create: true
+    slug: "{{year}}-{{title}}"
+    sortable_fields: [date, title]
+    summary: "{{title}} · {{date}}"
+    fields:
+      - { name: title, label: Event, widget: string }
+      - { name: date, label: Start date, widget: datetime, format: YYYY-MM-DD, date_format: MMMM D, YYYY, time_format: false }
+      - { name: end_date, label: End date, widget: datetime, format: YYYY-MM-DD, date_format: MMMM D, YYYY, time_format: false, required: false }
+      - { name: category, label: Category, widget: select, options: [Industry event, Partner education, Hiring event, Community event] }
+      - { name: location, label: Location, widget: string, required: false }
+      - { name: url, label: Link for details or registration, widget: string, required: false }
+      - { name: description, label: Description, widget: text, required: false }
+      - *sample_item
+
+  # ------------------------------------------------------------------ settings
+  - name: settings
+    label: Site settings
+    delete: false
+    files:
+      - name: settings
+        label: Site settings
+        file: content/settings.json
+        fields:
+          - { name: site_name, label: Site name, widget: string }
+          - { name: org_name, label: Organization name, widget: string }
+          - { name: site_url, label: Site address, widget: string, required: false, hint: "For example https://tourism.example.org (used for search engines)" }
+          - { name: footer_about, label: Footer description, widget: text }
+          - { name: visitor_site_label, label: Visitor website link text, widget: string }
+          - { name: visitor_site_url, label: Visitor website address, widget: string }
+          - { name: newsletter_url, label: Newsletter signup link, widget: string, required: false }
+          - { name: email, label: Contact email, widget: string, required: false }
+          - { name: phone, label: Phone, widget: string, required: false }
+          - { name: address, label: Address, widget: text, required: false }
+          - name: nav
+            label: Main menu
+            label_singular: menu item
+            widget: list
+            summary: "{{fields.label}}"
+            fields: &linkfields
+              - { name: label, label: Text, widget: string }
+              - { name: url, label: Link, widget: string }
+          - { name: footer_links, label: Footer links, label_singular: link, widget: list, summary: "{{fields.label}}", fields: *linkfields }
+          - { name: social, label: Social links, label_singular: link, widget: list, summary: "{{fields.label}}", fields: *linkfields }

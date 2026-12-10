@@ -1,0 +1,9 @@
+{
+  "name": "Sample Name",
+  "role": "Board Member",
+  "group": "Board",
+  "order": 2,
+  "email": "",
+  "photo": "",
+  "sample": true
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Hospitality Careers",
+  "eyebrow": "Work in tourism",
+  "intro": "Hospitality is one of our area's largest employers, with jobs from the front desk to the executive suite.",
+  "blocks": [
+    {
+      "type": "list",
+      "heading": "Job board",
+      "source": "jobs",
+      "show_filters": true,
+      "intro": "Open positions from local tourism and hospitality businesses. Click a job for details."
+    },
+    {
+      "type": "form",
+      "heading": "Partners: post a job",
+      "background": "sand",
+      "body": "Send us your opening and we'll add it to the job board, usually within two business days.",
+      "form_url": "",
+      "button_label": "Submit a job"
+    },
+    {
+      "type": "cards",
+      "heading": "Career paths in hospitality",
+      "cards": [
+        {
+          "title": "Hotels and lodging",
+          "body": "Front desk, housekeeping, sales, revenue management and general management."
+        },
+        {
+          "title": "Food and beverage",
+          "body": "Culinary, service, bar and restaurant management."
+        },
+        {
+          "title": "Attractions and events",
+          "body": "Operations, guest experience, event planning and marketing."
+        },
+        {
+          "title": "Day in the life",
+          "body": "Add profiles of local hospitality professionals.",
+          "link_label": "Read stories",
+          "link_url": "/news/"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Training, certifications and workforce programs",
+      "background": "sand",
+      "body": "List local training programs, certifications (for example, food safety and hospitality management) and workforce partners."
+    },
+    {
+      "type": "text",
+      "heading": "Schools, colleges and internships",
+      "body": "List partnerships with local schools and colleges, plus internship opportunities."
+    },
+    {
+      "type": "list",
+      "heading": "Hiring events and job fairs",
+      "source": "events",
+      "category": "Hiring event"
+    }
+  ]
+}

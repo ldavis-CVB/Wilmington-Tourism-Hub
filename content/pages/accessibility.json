@@ -1,0 +1,11 @@
+{
+  "title": "Accessibility Statement",
+  "eyebrow": "Accessibility",
+  "intro": "We want everyone to be able to use this website.",
+  "blocks": [
+    {
+      "type": "text",
+      "body": "We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA. Pages work with keyboards and screen readers, charts include a table version, and text can be resized.\n\nIf something on this site doesn't work for you, please [contact us](/contact/) and tell us the page and the problem. We'll fix it or get you the information another way."
+    }
+  ]
+}

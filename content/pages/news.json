@@ -1,0 +1,43 @@
+{
+  "title": "News & Insights",
+  "eyebrow": "News",
+  "intro": "Press releases, stories, the industry newsletter and upcoming industry events.",
+  "blocks": [
+    {
+      "type": "list",
+      "heading": "Latest news",
+      "source": "news",
+      "show_filters": true
+    },
+    {
+      "type": "list",
+      "heading": "Events calendar",
+      "background": "sand",
+      "source": "events",
+      "show_filters": true,
+      "intro": "Industry events, workshops and National Travel & Tourism Week."
+    },
+    {
+      "type": "newsletter",
+      "heading": "Industry newsletter",
+      "body": "Sign up, or browse past issues in the news list above (filter by Newsletter)."
+    },
+    {
+      "type": "text",
+      "heading": "Media room",
+      "body": "Journalists: find press releases above, and contact our communications team for interviews, story ideas, photos and b-roll.\n\nAdd your media contact here."
+    },
+    {
+      "type": "downloads",
+      "heading": "Press kit",
+      "files": [
+        {
+          "title": "Press kit",
+          "description": "Fact sheet, story ideas and approved images.",
+          "sample": true,
+          "format": "PDF"
+        }
+      ]
+    }
+  ]
+}
