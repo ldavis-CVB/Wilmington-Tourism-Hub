@@ -1,0 +1,43 @@
+name: Collect local jobs
+
+# Every morning (6:15 a.m. Eastern in winter), read the employers listed under
+# Site settings > Job sources in /admin and refresh data/collected-jobs.json.
+# A commit triggers Vercel to rebuild the site. Can also be run by hand from
+# the repository's Actions tab ("Run workflow").
+on:
+  schedule:
+    - cron: "15 11 * * *"
+  workflow_dispatch:
+  push:
+    paths: ["content/job-sources.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-jobs
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect jobs
+        run: python3 scripts/collect_jobs.py
+      - name: Save changes
+        run: |
+          if git diff --quiet -- data/; then
+            echo "No change in jobs."
+            exit 0
+          fi
+          git config user.name "job-collector"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/collected-jobs.json
+          git commit -m "Update collected jobs"
+          git pull --rebase origin main
+          git push
