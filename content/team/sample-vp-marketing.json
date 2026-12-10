@@ -1,9 +1,9 @@
 {
-  "name": "Sample Name",
-  "role": "Vice President of Marketing",
+  "name": "Megan Buchbinder",
+  "role": "Executive Vice President of Marketing & Strategy ",
   "group": "Leadership",
   "order": 2,
   "email": "",
   "photo": "",
-  "sample": true
+  "sample": false
 }
