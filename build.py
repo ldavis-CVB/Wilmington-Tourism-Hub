@@ -678,7 +678,7 @@ def shell(d, title, description, path, body, current=""):
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="brand" href="/"><span class="brand-name">{site}</span><span class="brand-sub">{org}</span></a>
+    <a class="brand" href="/"><img class="brand-logo" src="/assets/cvb-logo.svg" alt="{org}: {site} home" width="155" height="48"></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul>{nav}</ul>
