@@ -1,0 +1,107 @@
+{
+  "updated": "2026-12-10T21:04+00:00",
+  "jobs": [
+    {
+      "title": "PT Prep Cook",
+      "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/PT-Prep-Cook_R100126898",
+      "location": "Wilmington, NC",
+      "posted": "2026-12-08",
+      "job_type": "",
+      "employer": "Wilmington Convention Center",
+      "source": "workday",
+      "id": "convention-center-legends-global-https-asmglobal-wd1-myworkdayjobs-com-careers-job-wilmington-nc-pt-prep-cook-r100126898"
+    },
+    {
+      "title": "Part-Time Server - STARTING AT $22/HR",
+      "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/Part-Time-Server---STARTING-AT--22-HR_R100126341-1",
+      "location": "Wilmington, NC",
+      "posted": "2026-12-01",
+      "job_type": "",
+      "employer": "Wilmington Convention Center",
+      "source": "workday",
+      "id": "s-global-https-asmglobal-wd1-myworkdayjobs-com-careers-job-wilmington-nc-part-time-server-starting-at-22-hr-r100126341-1"
+    },
+    {
+      "title": "Part-Time Housekeeper - STARTING AT $22/HR",
+      "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/Part-Time-Housekeeper---STARTING-AT--22-HR_R100126738",
+      "location": "Wilmington, NC",
+      "posted": "2026-11-24",
+      "job_type": "",
+      "employer": "Wilmington Convention Center",
+      "source": "workday",
+      "id": "lobal-https-asmglobal-wd1-myworkdayjobs-com-careers-job-wilmington-nc-part-time-housekeeper-starting-at-22-hr-r100126738"
+    },
+    {
+      "title": "Resort Maintenance Technician",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b873581b-1203-4072-8b55-0d6dd9d414f5&jobId=9202018762145_61&lang=en_US",
+      "location": "Wrightsville Beach, NC",
+      "posted": "2026-11-10",
+      "job_type": "Full Time",
+      "employer": "Trailborn Surf & Sound",
+      "source": "adp",
+      "id": "scsr-default-mdf-recruitment-recruitment-html-cid-b873581b-1203-4072-8b55-0d6dd9d414f5-jobid-9202018762145-61-lang-en-us"
+    },
+    {
+      "title": "Kitchen Manager",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/8CF04040291EA9689422C3ED2E80C9BE/jobs/610662",
+      "location": "Wilmington, NC",
+      "posted": "2026-11-10",
+      "job_type": "Full Time",
+      "employer": "LM Restaurants",
+      "source": "jsonld",
+      "id": "lm-restaurants-wilmington-https-www-paycomonline-net-v4-ats-web-php-portal-8cf04040291ea9689422c3ed2e80c9be-jobs-610662"
+    },
+    {
+      "title": "Director of Sales",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b873581b-1203-4072-8b55-0d6dd9d414f5&jobId=9202017586566_8&lang=en_US",
+      "location": "Wrightsville Beach, NC",
+      "posted": "2026-11-09",
+      "job_type": "Full Time",
+      "employer": "Trailborn Surf & Sound",
+      "source": "adp",
+      "id": "ascsr-default-mdf-recruitment-recruitment-html-cid-b873581b-1203-4072-8b55-0d6dd9d414f5-jobid-9202017586566-8-lang-en-us"
+    },
+    {
+      "title": "Manager",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/8CF04040291EA9689422C3ED2E80C9BE/jobs/608482",
+      "location": "Wilmington, NC",
+      "posted": "2026-11-02",
+      "job_type": "Full Time",
+      "employer": "LM Restaurants",
+      "source": "jsonld",
+      "id": "lm-restaurants-wilmington-https-www-paycomonline-net-v4-ats-web-php-portal-8cf04040291ea9689422c3ed2e80c9be-jobs-608482"
+    }
+  ],
+  "report": [
+    {
+      "employer": "LM Restaurants (Wilmington)",
+      "status": "ok",
+      "count": 2,
+      "note": "Read 11 listings, 2 in the area and matching."
+    },
+    {
+      "employer": "LM Restaurants (Wrightsville Beach)",
+      "status": "ok",
+      "count": 0,
+      "note": "Read 12 listings, 0 in the area and matching."
+    },
+    {
+      "employer": "Wilmington Convention Center (Legends Global)",
+      "status": "ok",
+      "count": 3,
+      "note": "Read 3 listings, 3 in the area and matching."
+    },
+    {
+      "employer": "Trailborn Surf & Sound",
+      "status": "ok",
+      "count": 2,
+      "note": "Read 53 listings, 2 in the area and matching."
+    },
+    {
+      "employer": "Tailwind Concessions (ILM airport)",
+      "status": "ok",
+      "count": 0,
+      "note": "Read 63 listings, 0 in the area and matching."
+    }
+  ]
+}
