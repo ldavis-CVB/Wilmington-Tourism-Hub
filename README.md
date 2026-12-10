@@ -57,6 +57,9 @@ accept, they can log in at /admin.
 
 ## Editing guide for staff
 
+- **Live preview:** the right side of the editor shows the page as you type, in the
+  site's own design. Lists of news, jobs and so on show as a yellow stand-in box
+  there, and fill in on the live site. Click the eye icon to hide or show the preview.
 - **Pages:** each page is a stack of *blocks* (text, stat tiles, charts, cards,
   FAQs, forms, downloads, video, lists). Open a page, change a block, or use
   *Add block* to add one, then drag to reorder. Click **Publish** when done.

@@ -17,9 +17,8 @@ backend:
 media_folder: assets/uploads
 public_folder: /assets/uploads
 
-# The live site is the preview: changes appear there about a minute after publishing.
-editor:
-  preview: false
+# The editor shows a live preview beside the form (drawn by admin/preview.js).
+# Published changes reach the live site about a minute later.
 
 collections:
 
@@ -375,6 +374,8 @@ collections:
   - name: settings
     label: Site settings
     delete: false
+    editor:
+      preview: false
     files:
       - name: settings
         label: Site settings
