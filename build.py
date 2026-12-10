@@ -191,10 +191,32 @@ def load():
         "research": sorted(load_folder("research"), key=lambda i: str(i.get("date", "")), reverse=True),
         "team": sorted(load_folder("team"), key=lambda i: (int(i.get("order") or 99), i.get("name", ""))),
         "events": sorted(load_folder("events"), key=lambda i: str(i.get("date", ""))),
+        "collected": load_collected(),
     }
     if "home" not in data["pages"]:
         raise BuildError("content/pages/home.json is missing; the site needs a home page")
     return data
+
+
+def load_collected():
+    """Jobs gathered daily from employers' own career sites by scripts/collect_jobs.py."""
+    path = ROOT / "data" / "collected-jobs.json"
+    if not path.exists():
+        return {"updated": "", "jobs": []}
+    data = read_json(path)
+    for j in data.get("jobs", []):
+        j["collected"] = True
+        j["job_type"] = normalize_job_type(j.get("job_type"))
+    return data
+
+
+def normalize_job_type(value):
+    v = (value or "").lower()
+    for word, label in (("intern", "Internship"), ("season", "Seasonal"), ("temp", "Seasonal"),
+                        ("part", "Part-time"), ("full", "Full-time")):
+        if word in v:
+            return label
+    return ""
 
 
 def page_url(slug):
@@ -504,6 +526,12 @@ def list_news(items, b):
 def list_jobs(items, b):
     rows = ""
     for j in items:
+        if j.get("collected"):
+            facts = " · ".join(esc(x) for x in (j.get("employer"), j.get("location"), j.get("job_type")) if x)
+            posted = "Posted %s" % nice_date(j["posted"]) if j.get("posted") else "On the employer's site"
+            rows += '<div class="job job-ext" data-category="%s"><a class="job-link" href="%s" target="_blank" rel="noopener"><span class="job-title">%s <span class="ext" aria-label="(opens the employer\'s website)">↗</span></span><span class="job-facts">%s</span><span class="job-posted">%s</span></a></div>' % (
+                attr(j.get("job_type")), attr(safe_url(j.get("url"))), esc(j.get("title")), facts, posted)
+            continue
         facts = " · ".join(esc(x) for x in (j.get("employer"), j.get("location"), j.get("job_type"), j.get("pay")) if x)
         apply = button("Apply", j.get("apply_url"))
         rows += '<details class="job" data-category="%s" data-expires="%s"><summary><span class="job-title">%s%s</span><span class="job-facts">%s</span><span class="job-posted">Posted %s</span></summary><div class="prose">%s</div><div class="btn-row">%s</div></details>' % (
@@ -563,6 +591,11 @@ def b_list(b, d):
         items = [i for i in items if (i.get(CATEGORY_KEY[source]) or "") == b["category"]]
     if source == "jobs":
         items = [j for j in items if not j.get("expires") or str(j["expires"]) >= TODAY]
+        if b.get("include_collected", True):
+            collected = [j for j in d["collected"].get("jobs", []) if safe_url(j.get("url"))]
+            if b.get("category"):
+                collected = [j for j in collected if j.get("job_type") == b["category"]]
+            items = sorted(items + collected, key=lambda j: str(j.get("posted") or ""), reverse=True)
     if source == "events":
         items = [e for e in items if str(e.get("end_date") or e.get("date") or "") >= TODAY]
     if b.get("limit"):
@@ -579,6 +612,10 @@ def b_list(b, d):
         inner += '<p class="empty">Nothing here yet.</p>'
     else:
         inner += LISTS[source](items, b)
+    if source == "jobs" and any(i.get("collected") for i in items):
+        updated = d["collected"].get("updated", "")[:10]
+        inner += '<p class="source">Jobs marked ↗ come straight from local employers\' own websites and open there. Updated daily%s.</p>' % (
+            ", last on " + nice_date(updated) if updated else "")
     if b.get("link_label") and safe_url(b.get("link_url")):
         inner += '<p class="more"><a class="card-link" href="%s">%s →</a></p>' % (attr(safe_url(b["link_url"])), esc(b["link_label"]))
     return section(b, inner)
@@ -727,6 +764,9 @@ def search_index(d):
     for j in d["jobs"]:
         if not j.get("expires") or str(j["expires"]) >= TODAY:
             docs.append({"t": "%s, %s" % (j.get("title"), j.get("employer")), "u": "/careers/#job-board", "k": "Job", "x": plain(j.get("description"))[:1000]})
+    for j in d["collected"].get("jobs", []):
+        if safe_url(j.get("url")):
+            docs.append({"t": "%s, %s" % (j.get("title"), j.get("employer")), "u": j["url"], "k": "Job", "x": "%s %s" % (j.get("location", ""), j.get("job_type", ""))})
     return json.dumps(docs, ensure_ascii=False)
 
 

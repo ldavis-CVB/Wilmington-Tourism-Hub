@@ -1,0 +1,62 @@
+{
+  "places": [
+    "Wilmington",
+    "Wrightsville Beach",
+    "Carolina Beach",
+    "Kure Beach",
+    "Castle Hayne",
+    "New Hanover"
+  ],
+  "keywords": [],
+  "exclude_keywords": [
+    "nurse",
+    "rn ",
+    "physician",
+    "pharmac",
+    "therapist",
+    "engineer",
+    "software",
+    "attorney",
+    "driver cdl"
+  ],
+  "max_age_days": 45,
+  "employers": [
+    {
+      "name": "LM Restaurants (Wilmington)",
+      "display_name": "LM Restaurants",
+      "enabled": true,
+      "platform": "jsonld",
+      "url": "https://www.lmrest.com/jobs-listing/?city=Wilmington",
+      "link_pattern": "paycomonline\\.net/v4/ats/web\\.php/portal/[0-9A-F]+/jobs/\\d+"
+    },
+    {
+      "name": "LM Restaurants (Wrightsville Beach)",
+      "display_name": "LM Restaurants",
+      "enabled": true,
+      "platform": "jsonld",
+      "url": "https://www.lmrest.com/jobs-listing/?city=Wrightsville%20Beach",
+      "link_pattern": "paycomonline\\.net/v4/ats/web\\.php/portal/[0-9A-F]+/jobs/\\d+"
+    },
+    {
+      "name": "Wilmington Convention Center (Legends Global)",
+      "display_name": "Wilmington Convention Center",
+      "enabled": true,
+      "platform": "workday",
+      "url": "https://asmglobal.wd1.myworkdayjobs.com/careers",
+      "search": "Wilmington"
+    },
+    {
+      "name": "Trailborn Surf & Sound",
+      "enabled": true,
+      "platform": "adp",
+      "id": "b873581b-1203-4072-8b55-0d6dd9d414f5"
+    },
+    {
+      "name": "Tailwind Concessions (ILM airport)",
+      "display_name": "Tailwind Concessions",
+      "enabled": true,
+      "platform": "adp",
+      "id": "e43947c0-0245-4447-ba39-d2ad679b0bd7"
+    }
+  ]
+}

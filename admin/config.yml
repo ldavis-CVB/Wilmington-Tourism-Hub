@@ -401,3 +401,40 @@ collections:
               - { name: url, label: Link, widget: string }
           - { name: footer_links, label: Footer links, label_singular: link, widget: list, summary: "{{fields.label}}", fields: *linkfields }
           - { name: social, label: Social links, label_singular: link, widget: list, summary: "{{fields.label}}", fields: *linkfields }
+
+      - name: job-sources
+        label: Job sources (daily job collector)
+        file: content/job-sources.json
+        fields:
+          - { name: places, label: Places that count as local, widget: list, hint: "A job is kept when its location names one of these and, if a state is given, it is NC." }
+          - { name: keywords, label: Only keep job titles containing, widget: list, required: false, hint: "Leave empty to keep every local job from these employers." }
+          - { name: exclude_keywords, label: Skip job titles containing, widget: list, required: false }
+          - { name: max_age_days, label: Hide jobs older than (days), widget: number, value_type: int, default: 45 }
+          - name: employers
+            label: Employers
+            label_singular: employer
+            widget: list
+            summary: "{{fields.name}} ({{fields.platform}})"
+            fields:
+              - { name: name, label: Employer name, widget: string }
+              - { name: enabled, label: Collect jobs, widget: boolean, default: true }
+              - { name: display_name, label: Show on the site as, widget: string, required: false, hint: "Optional, e.g. a hotel name instead of the management company" }
+              - name: platform
+                label: Hiring system
+                widget: select
+                options:
+                  - { label: Greenhouse, value: greenhouse }
+                  - { label: Lever, value: lever }
+                  - { label: SmartRecruiters, value: smartrecruiters }
+                  - { label: Workday, value: workday }
+                  - { label: BambooHR, value: bamboohr }
+                  - { label: Paylocity, value: paylocity }
+                  - { label: ADP Workforce Now, value: adp }
+                  - { label: "Other (pages with standard job data)", value: jsonld }
+              - { name: id, label: Account name on the hiring system, widget: string, required: false, hint: "Greenhouse, Lever, SmartRecruiters, BambooHR or ADP (the cid in the careers address) only: the short name in the careers address" }
+              - { name: url, label: Careers page address, widget: string, required: false, hint: "Workday, Paylocity and Other: the full address of the job list page" }
+              - { name: link_pattern, label: Job link pattern (Other only), widget: string, required: false, hint: "Advanced: which links on the page are job postings" }
+              - { name: search, label: Search words (Workday only), widget: string, required: false, hint: "Defaults to Wilmington" }
+              - { name: all_local, label: "Every job here is local", widget: boolean, default: false, hint: "Turn on for a single-location employer whose listings don't name a city" }
+              - { name: keywords, label: Only keep titles containing, widget: list, required: false }
+              - { name: exclude_keywords, label: Also skip titles containing, widget: list, required: false }
