@@ -3,16 +3,16 @@
   "description": "How tourism supports our community: visitor spending, jobs, tax relief, research, and ways to get involved.",
   "blocks": [
     {
-      "type": "hero_stat",
-      "eyebrow": "Tourism by the numbers",
-      "value": "$X.XB",
-      "sample": true,
-      "label": "Visitors spent $X.X billion in our community last year, supporting local jobs, businesses and services.",
-      "source": "SAMPLE. Add your economic impact source in the site editor.",
-      "button_label": "See the numbers",
       "button_url": "/tourism-by-the-numbers/",
+      "button_label": "See the numbers",
+      "eyebrow": "Tourism by the numbers",
+      "sample": true,
+      "second_button_url": "/why-tourism-matters/",
+      "value": "$1.2B",
       "second_button_label": "Why tourism matters",
-      "second_button_url": "/why-tourism-matters/"
+      "label": "Visitors spent $1.2 billion in our community last year, supporting local jobs, businesses and services.",
+      "type": "hero_stat",
+      "source": "SAMPLE. Add your economic impact source in the site editor."
     },
     {
       "type": "audiences",
