@@ -76,9 +76,9 @@
       "heading": "Staff",
       "source": "team",
       "category": "Staff",
-      "link_label": "Full staff directory",
-      "link_url": "/contact/",
-      "limit": 1
+      "link_label": "",
+      "link_url": "",
+      "limit": 6
     },
     {
       "type": "downloads",
