@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T21:04+00:00",
+  "updated": "2026-12-12T04:13+00:00",
   "jobs": [
     {
       "title": "PT Prep Cook",
       "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/PT-Prep-Cook_R100126898",
       "location": "Wilmington, NC",
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "job_type": "",
       "employer": "Wilmington Convention Center",
       "source": "workday",
@@ -15,7 +15,7 @@
       "title": "Part-Time Server - STARTING AT $22/HR",
       "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/Part-Time-Server---STARTING-AT--22-HR_R100126341-1",
       "location": "Wilmington, NC",
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "job_type": "",
       "employer": "Wilmington Convention Center",
       "source": "workday",
@@ -25,7 +25,7 @@
       "title": "Part-Time Housekeeper - STARTING AT $22/HR",
       "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/Part-Time-Housekeeper---STARTING-AT--22-HR_R100126738",
       "location": "Wilmington, NC",
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "job_type": "",
       "employer": "Wilmington Convention Center",
       "source": "workday",
@@ -95,13 +95,13 @@
       "employer": "Trailborn Surf & Sound",
       "status": "ok",
       "count": 2,
-      "note": "Read 53 listings, 2 in the area and matching."
+      "note": "Read 55 listings, 2 in the area and matching."
     },
     {
       "employer": "Tailwind Concessions (ILM airport)",
       "status": "ok",
       "count": 0,
-      "note": "Read 63 listings, 0 in the area and matching."
+      "note": "Read 65 listings, 0 in the area and matching."
     }
   ]
 }
