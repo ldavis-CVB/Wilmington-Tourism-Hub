@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:13+00:00",
+  "updated": "2026-12-13T02:58+00:00",
   "jobs": [
     {
       "title": "PT Prep Cook",
@@ -95,13 +95,13 @@
       "employer": "Trailborn Surf & Sound",
       "status": "ok",
       "count": 2,
-      "note": "Read 55 listings, 2 in the area and matching."
+      "note": "Read 56 listings, 2 in the area and matching."
     },
     {
       "employer": "Tailwind Concessions (ILM airport)",
       "status": "ok",
       "count": 0,
-      "note": "Read 65 listings, 0 in the area and matching."
+      "note": "Read 62 listings, 0 in the area and matching."
     }
   ]
 }
