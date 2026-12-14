@@ -34,7 +34,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "content" / "job-sources.json"
 OUT = ROOT / "data" / "collected-jobs.json"
 
-USER_AGENT = "TourismWorksHere-JobCollector/1.0 (+https://wilmington-tourism-hub.vercel.app/careers/)"
+USER_AGENT = "TourismWorksHere-JobCollector/1.0 (+https://www.wilmtourism.com/careers/)"
 PAUSE_SECONDS = 1.5
 TIMEOUT = 30
 NOW = dt.datetime.now(dt.timezone.utc)
