@@ -789,10 +789,8 @@ def configure_editor(settings):
     owner, slug = os.environ.get("VERCEL_GIT_REPO_OWNER"), os.environ.get("VERCEL_GIT_REPO_SLUG")
     if owner and slug:
         text = re.sub(r"(?m)^(  repo:).*$", r"\1 %s/%s" % (owner, slug), text)
-    host = (settings.get("site_url") or "").rstrip("/") or (
-        "https://" + os.environ["VERCEL_PROJECT_PRODUCTION_URL"] if os.environ.get("VERCEL_PROJECT_PRODUCTION_URL") else "")
-    if host:
-        text = text.replace("  name: github\n", "  name: github\n  base_url: %s\n" % host, 1)
+    # The sign-in address (backend base_url) is set in admin/index.html from the
+    # address the editor is opened at, so it works on any domain.
     path.write_text(text, encoding="utf-8")
 
 

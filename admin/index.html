@@ -7,7 +7,26 @@
 <title>Tourism hub — Site editor</title>
 </head>
 <body>
+<script>window.CMS_MANUAL_INIT = true;</script>
 <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
 <script src="/admin/preview.js"></script>
+<script>
+  // Sign in through whichever address the editor is opened at (the vercel.app
+  // address or the custom domain): read config.yml, add that address as the
+  // sign-in base_url, and hand the result to the editor.
+  fetch("/admin/config.yml", { cache: "no-store" })
+    .then(function (r) { return r.text(); })
+    .then(function (yaml) {
+      yaml = yaml.replace(/^(\s*)name: github\s*$/m, function (line, indent) {
+        return line + "\n" + indent + "base_url: " + window.location.origin;
+      });
+      var link = document.createElement("link");
+      link.rel = "cms-config-url";
+      link.type = "text/yaml";
+      link.href = URL.createObjectURL(new Blob([yaml], { type: "text/yaml" }));
+      document.head.appendChild(link);
+      CMS.init();
+    });
+</script>
 </body>
 </html>
