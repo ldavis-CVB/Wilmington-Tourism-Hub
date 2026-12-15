@@ -29,14 +29,14 @@
           "url": "/community/"
         },
         {
-          "label": "Stakeholder or elected official",
-          "description": "Economic impact, lodging performance, research and ready-to-use fact sheets.",
-          "url": "/tourism-by-the-numbers/"
-        },
-        {
           "label": "Job seeker",
           "description": "Open positions, career paths and training across hospitality.",
           "url": "/careers/"
+        },
+        {
+          "label": "Stakeholder or elected official",
+          "description": "Economic impact, lodging performance, research and ready-to-use fact sheets.",
+          "url": "/tourism-by-the-numbers/"
         }
       ]
     },
