@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:18+00:00",
+  "updated": "2026-12-17T17:13+00:00",
   "jobs": [
     {
       "title": "PT HR Assistant",
@@ -85,13 +85,13 @@
       "employer": "Trailborn Surf & Sound",
       "status": "ok",
       "count": 1,
-      "note": "Read 64 listings, 1 in the area and matching."
+      "note": "Read 63 listings, 1 in the area and matching."
     },
     {
       "employer": "Tailwind Concessions (ILM airport)",
       "status": "ok",
       "count": 1,
-      "note": "Read 61 listings, 1 in the area and matching."
+      "note": "Read 59 listings, 1 in the area and matching."
     }
   ]
 }
