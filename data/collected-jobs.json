@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-18T16:47+00:00",
+  "updated": "2026-12-19T15:55+00:00",
   "jobs": [
+    {
+      "title": "FT Catering Sales Manager",
+      "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/FT-Catering-Sales-Manager_R100127069",
+      "location": "Wilmington, NC",
+      "posted": "2026-12-17",
+      "job_type": "",
+      "employer": "Wilmington Convention Center",
+      "source": "workday",
+      "id": "nter-legends-global-https-asmglobal-wd1-myworkdayjobs-com-careers-job-wilmington-nc-ft-catering-sales-manager-r100127069"
+    },
     {
       "title": "PT HR Assistant",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e43947c0-0245-4447-ba39-d2ad679b0bd7&jobId=9201214711955_1&lang=en_US",
@@ -10,6 +20,26 @@
       "employer": "Tailwind Concessions",
       "source": "adp",
       "id": "ascsr-default-mdf-recruitment-recruitment-html-cid-e43947c0-0245-4447-ba39-d2ad679b0bd7-jobid-9201214711955-1-lang-en-us"
+    },
+    {
+      "title": "PT Prep Cook",
+      "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/PT-Prep-Cook_R100126898",
+      "location": "Wilmington, NC",
+      "posted": "2026-12-08",
+      "job_type": "",
+      "employer": "Wilmington Convention Center",
+      "source": "workday",
+      "id": "convention-center-legends-global-https-asmglobal-wd1-myworkdayjobs-com-careers-job-wilmington-nc-pt-prep-cook-r100126898"
+    },
+    {
+      "title": "Part-Time Housekeeper - STARTING AT $22/HR",
+      "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/Part-Time-Housekeeper---STARTING-AT--22-HR_R100126738",
+      "location": "Wilmington, NC",
+      "posted": "2026-11-24",
+      "job_type": "",
+      "employer": "Wilmington Convention Center",
+      "source": "workday",
+      "id": "lobal-https-asmglobal-wd1-myworkdayjobs-com-careers-job-wilmington-nc-part-time-housekeeper-starting-at-22-hr-r100126738"
     },
     {
       "title": "OFFICE ASSISTANT",
@@ -57,15 +87,15 @@
     },
     {
       "employer": "Wilmington Convention Center (Legends Global)",
-      "status": "skipped",
-      "count": 0,
-      "note": "Not read today: the site answered 429 for https://asmglobal.wd1.myworkdayjobs.com/wday/cxs/asmglobal/careers/jobs. Kept 0 jobs from the last good read."
+      "status": "ok",
+      "count": 3,
+      "note": "Read 3 listings, 3 in the area and matching."
     },
     {
       "employer": "Trailborn Surf & Sound",
       "status": "ok",
       "count": 1,
-      "note": "Read 59 listings, 1 in the area and matching."
+      "note": "Read 61 listings, 1 in the area and matching."
     },
     {
       "employer": "Tailwind Concessions (ILM airport)",
