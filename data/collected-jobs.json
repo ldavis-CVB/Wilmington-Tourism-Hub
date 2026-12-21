@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-20T16:10+00:00",
+  "updated": "2026-12-21T20:15+00:00",
   "jobs": [
     {
-      "title": "FT Catering Sales Manager",
+      "title": "KITCHEN MANAGER",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e43947c0-0245-4447-ba39-d2ad679b0bd7&jobId=9201266222435_176&lang=en_US",
+      "location": "Wilmington, NC",
+      "posted": "2026-12-21",
+      "job_type": "Full Time",
+      "employer": "Tailwind Concessions",
+      "source": "adp",
+      "id": "csr-default-mdf-recruitment-recruitment-html-cid-e43947c0-0245-4447-ba39-d2ad679b0bd7-jobid-9201266222435-176-lang-en-us"
+    },
+    {
+      "title": "Catering Sales Manager",
       "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/FT-Catering-Sales-Manager_R100127069",
       "location": "Wilmington, NC",
-      "posted": "2026-12-17",
+      "posted": "2026-12-21",
       "job_type": "",
       "employer": "Wilmington Convention Center",
       "source": "workday",
@@ -95,13 +105,13 @@
       "employer": "Trailborn Surf & Sound",
       "status": "ok",
       "count": 1,
-      "note": "Read 63 listings, 1 in the area and matching."
+      "note": "Read 64 listings, 1 in the area and matching."
     },
     {
       "employer": "Tailwind Concessions (ILM airport)",
       "status": "ok",
-      "count": 2,
-      "note": "Read 57 listings, 2 in the area and matching."
+      "count": 3,
+      "note": "Read 55 listings, 3 in the area and matching."
     }
   ]
 }
