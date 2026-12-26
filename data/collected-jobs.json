@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:47+00:00",
+  "updated": "2026-12-26T16:52+00:00",
   "jobs": [
     {
       "title": "KITCHEN MANAGER",
@@ -45,7 +45,7 @@
       "title": "Part-Time Housekeeper - STARTING AT $22/HR",
       "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/Part-Time-Housekeeper---STARTING-AT--22-HR_R100126738",
       "location": "Wilmington, NC",
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "job_type": "",
       "employer": "Wilmington Convention Center",
       "source": "workday",
@@ -60,24 +60,14 @@
       "employer": "Tailwind Concessions",
       "source": "adp",
       "id": "csr-default-mdf-recruitment-recruitment-html-cid-e43947c0-0245-4447-ba39-d2ad679b0bd7-jobid-9201247772397-518-lang-en-us"
-    },
-    {
-      "title": "Kitchen Manager",
-      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/8CF04040291EA9689422C3ED2E80C9BE/jobs/610662",
-      "location": "Wilmington, NC",
-      "posted": "2026-11-10",
-      "job_type": "Full Time",
-      "employer": "LM Restaurants",
-      "source": "jsonld",
-      "id": "lm-restaurants-wilmington-https-www-paycomonline-net-v4-ats-web-php-portal-8cf04040291ea9689422c3ed2e80c9be-jobs-610662"
     }
   ],
   "report": [
     {
       "employer": "LM Restaurants (Wilmington)",
       "status": "ok",
-      "count": 1,
-      "note": "Read 11 listings, 1 in the area and matching."
+      "count": 0,
+      "note": "Read 11 listings, 0 in the area and matching."
     },
     {
       "employer": "LM Restaurants (Wrightsville Beach)",
@@ -101,7 +91,7 @@
       "employer": "Tailwind Concessions (ILM airport)",
       "status": "ok",
       "count": 3,
-      "note": "Read 56 listings, 3 in the area and matching."
+      "note": "Read 54 listings, 3 in the area and matching."
     }
   ]
 }
