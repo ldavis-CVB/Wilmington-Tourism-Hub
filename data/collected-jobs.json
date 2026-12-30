@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:50+00:00",
+  "updated": "2026-12-30T22:25+00:00",
   "jobs": [
     {
       "title": "KITCHEN MANAGER",
@@ -22,16 +22,6 @@
       "id": "nter-legends-global-https-asmglobal-wd1-myworkdayjobs-com-careers-job-wilmington-nc-ft-catering-sales-manager-r100127069"
     },
     {
-      "title": "PT HR Assistant",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e43947c0-0245-4447-ba39-d2ad679b0bd7&jobId=9201214711955_1&lang=en_US",
-      "location": "Wilmington, NC",
-      "posted": "2026-12-14",
-      "job_type": "Part Time",
-      "employer": "Tailwind Concessions",
-      "source": "adp",
-      "id": "ascsr-default-mdf-recruitment-recruitment-html-cid-e43947c0-0245-4447-ba39-d2ad679b0bd7-jobid-9201214711955-1-lang-en-us"
-    },
-    {
       "title": "PT Prep Cook",
       "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/PT-Prep-Cook_R100126898",
       "location": "Wilmington, NC",
@@ -45,7 +35,7 @@
       "title": "Part-Time Housekeeper - STARTING AT $22/HR",
       "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilmington-NC/Part-Time-Housekeeper---STARTING-AT--22-HR_R100126738",
       "location": "Wilmington, NC",
-      "posted": "2026-11-29",
+      "posted": "2026-11-30",
       "job_type": "",
       "employer": "Wilmington Convention Center",
       "source": "workday",
@@ -75,13 +65,13 @@
       "employer": "Trailborn Surf & Sound",
       "status": "ok",
       "count": 0,
-      "note": "Read 61 listings, 0 in the area and matching."
+      "note": "Read 64 listings, 0 in the area and matching."
     },
     {
       "employer": "Tailwind Concessions (ILM airport)",
       "status": "ok",
-      "count": 2,
-      "note": "Read 56 listings, 2 in the area and matching."
+      "count": 1,
+      "note": "Read 55 listings, 1 in the area and matching."
     }
   ]
 }
